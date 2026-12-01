@@ -1,4 +1,4 @@
-const CACHE='jobcircular-v4';
+const CACHE='jobcircular-v5';
 const BASE='https://fearyourcreatorndonotwasteothersright.blogspot.com';
 const ASSETS=['./','index.html','manifest.json','icons/icon-192.png','icons/badge-72.png'];
 
